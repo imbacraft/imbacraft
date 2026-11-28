@@ -11,8 +11,8 @@ Building scalable backend systems and full-stack applications across **banking, 
 
 ---
 
-### 💻 Languages
+### ⚡ Recent Activity
 
-<img src="https://github.com/imbacraft/imbacraft/blob/main/github-metrics.svg" alt="Languages" />
+<img src="./github-metrics.svg" alt="Recent Activity" />
 
-<sub>📊 Auto-updated daily via [lowlighter/metrics](https://github.com/lowlighter/metrics) · Connect on [LinkedIn](https://www.linkedin.com/in/dimitriosbouzoukas)</sub>
+<sub>📊 Auto-updated daily via <a href="https://github.com/lowlighter/metrics">lowlighter/metrics</a> · Connect on <a href="https://www.linkedin.com/in/dimitriosbouzoukas">LinkedIn</a></sub>
