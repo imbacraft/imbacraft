@@ -18,8 +18,3 @@ jobs:
           base: header, activity
           base_indepth: yes
           config_timezone: Europe/Athens
-          plugin_lines: yes
-          plugin_activity: yes
-          plugin_activity_limit: 5
-          plugin_activity_filter: all
-          plugin_activity_days: 30
