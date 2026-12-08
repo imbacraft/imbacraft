@@ -6,7 +6,6 @@ Building scalable backend systems and full-stack applications across **banking, 
 
 ### 🚀 Highlighted Work
 
-* **[mindmodel](https://github.com/imbacraft/mindmodel)** — Architectural documentation and codebase mental-model specification designed to make system entry points, state boundaries, and sources of truth explicit.
 * **[dusk.nvim](https://github.com/imbacraft/dusk.nvim)** `Lua` — Fast, minimal Neovim distribution engineered specifically for Full Stack Java and Spring development.
 
 ---
